@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+
+        <title>Sereno's CDE Bookings</title>
+
+         <link rel="icon" type="image/png" href="SerenosCDEHeader.jpg">
+
+        <meta charset="utf-8">
+
+        <meta name="author" content="Destiny Gibson">
+
+        <meta name="description" content="This webpage is the booking page for Sereno's Car Detailing Enterprise.">
+
+        <link rel="canonical" href="https://scde.com/home/">
+
+        <link rel="stylesheet" href="style.css">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    </head>
+    <body>
+        <!--<img class="banner" src="SerenosCDEHeader.jpg">-->
+        <nav class="menu">
+            <div class="logo">
+                <img src="SerenosCDELogo.png" alt="SCDE Logo" width="150px">
+            </div>
+            <div>
+            <ul class="panel">
+                <a href="index.html">Home</a>
+                <a href="#">About Us</a>
+                <a href="SerenosCDEWork.html">Our Work</a>
+                <a id="active" href="SerenosCDEBookings.html">Bookings</a>
+            </ul>
+            </div>
+        </nav>
+        <br><br><br><br><br><br>
+        <h1 id="myheadphone" class="header">
+            Book Us Today!
+        </h1><br>
+
+        <p class="intro">
+            Explore the variety of services that we offer and give your car the attention it needs.
+        </p><br>
+         <p class="intro">
+            Schedule an appointment with us today!
+            </p><br>
+        <div class="book"><form>
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" name="fname" placeholder="John" required><br>
+
+            <label for="lname">Last Name:</label><br>
+            <input type="text" id="lname" name="lname" placeholder="Doe" required><br>
+
+            <label for="phnum">Phone Contact:</label><br>
+            <input type="tel" id="phnum" name="phnum" pattern="[0-9]{3}-[0-9]{4}" placeholder="123-4567" required><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="johndoe@gmail.com" required><br>
+
+            <label for="serv1">Service 1:</label><br>
+            <select name="serv1" id="serv1" required>
+                <option value="extdet">Exterior Detail</option>
+                <option value="vac">Vacuuming</option>
+                <option value="intdet">Interior Detail</option>
+                <option value="fulldet">Full Detail</option>
+                <option value="headrep">Headlight Repairs</option>
+            </select><br>
+
+            <label for="serve2">Service 2 (optional):</label><br>
+            <select name="serv1" id="serv1">
+                <option value="extdet">Exterior Detail</option>
+                <option value="vac">Vacuuming</option>
+                <option value="intdet">Interior Detail</option>
+                <option value="fulldet">Full Detail</option>
+                <option value="headrep">Headlight Repairs</option>
+            </select><br>
+
+            <label for="date">Date:</label><br>
+            <input type="date" id="dte" name="dte" required><br>
+
+            <label for="time">Time:</label><br>
+            <input type="time" id="tme" name="tme" required><br>
+
+            <label for="address">Address:</label><br>
+            <input type="text" id="addr" name="addr" required><br>
+
+            <label for="addcom">Additional Comments/Directions:</label><br>
+            <textarea id="addcom" name="addcom" rows="4" cols="50"></textarea><br>
+
+            <input type="submit" value="Submit">
+        </form></div>
+        <footer>
+            <p>Sereno's Car Detailing Enterprise</p>
+        </footer>
+    </body>

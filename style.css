@@ -1,0 +1,317 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+
+body {
+    background-image: linear-gradient(#26658C, #023859, #011C40);
+    background-repeat: no-repeat;
+    color: #A7EBF2;
+}
+
+h1 {
+    text-align: center;
+}
+
+.headphone {
+    padding-top: 10rem;
+    text-align: center;
+}
+
+.banner {
+    width:90%;
+    height: 5rem;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.show {
+    width: 80%;
+    padding: 5%;
+    padding-top: 0;
+    margin: 5%;
+    align-content: center;
+    /**align-items: center;**/
+}
+
+.intro {
+    text-align: center;
+}
+
+.menu {
+    background-image: linear-gradient(to right, #011C40, #023859);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    /**position: static;**/
+    padding-top: 0;
+    margin: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    padding: 1rem 2rem;
+    color: #A7EBF2;
+    display: inline;
+    font-size: 1rem;
+}
+
+#active {
+    text-decoration: none;
+    color: #011C40;
+    background-color: #A7EBF2;
+}
+
+
+.line a{
+    text-decoration: none;
+    color: #A7EBF2;
+    font-size: 1rem;
+
+}
+
+.panel {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    float: right;
+    align-items: center;
+}
+
+/*.line li {
+    display: inline;
+}
+
+.line a {
+    color: #A7EBF2;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+    border-radius: 2rem;
+}*/
+
+.line a:hover {
+    /**background-color: #A7EBF2;
+    color: #011C40;
+    border: solid #A7EBF2 1rem;
+    border-radius: 2rem;**/
+    text-decoration: underline;
+}
+
+.displayr {
+    float: right;
+    width: 15rem;
+    height: auto;
+    margin-left: 2rem;
+    margin-bottom: 0.5rem;
+    border: groove #7A002B 1rem;
+}
+
+.displayl {
+    float: left;
+    width: 15rem;
+    height: auto;
+    margin-right: 2rem;
+    margin-bottom: 0.5rem;
+    border: groove #AC1634 1rem;
+}
+
+.disleft {
+    justify-content: left;
+    text-align: center;
+}
+
+.disright {
+    justify-content: right;
+    text-align: center;
+}
+
+#explan {
+    display: flex;
+    text-align: justify;
+    text-align: center;
+}
+
+.subsec {
+    display: flow-root;
+    margin: 3rem;
+    padding: 1.5rem;
+}
+
+footer {
+    background-image: linear-gradient(to right, #26658C, #A7EBF2);
+    color:#011C40;
+    text-align: center;
+    padding: 0.5rem;
+}
+
+ .book {
+    display: flex;
+    justify-content: center;
+    text-align: left;
+ }
+
+form {
+    width: 40%;
+    border-radius: 0.25rem;
+    padding: 0.25rem;
+}
+
+label {
+    display: block;
+    padding: 0.1rem;
+    margin: 0.25rem, 0;
+    box-sizing: border-box;
+    /**justify-content: left;
+    text-align: center;**/
+}
+
+input, select {
+    width: 100%;
+    padding: 0.5rem;
+    margin: 0.25rem, 0;
+    box-sizing: border-box;
+}
+ input[type=submit] {
+    width: 100%;
+    background-color: #A7EBF2;
+    color: #011C40;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-radius: 0.1rem;
+    cursor: pointer; 
+ }
+
+ input[type=submit]:hover {
+    background-color: #26658C;
+    color: #A7EBF2;
+    border-style: solid;
+    border-color: #011C40;
+    width: 100%;
+    
+ }
+
+ textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin: 0.25rem, 0;
+    box-sizing: border-box;
+ }
+
+.phosym {
+    font-size: 2rem;
+}
+
+.proj {
+    width: 80%;
+    margin: 0 10%;
+    display: flex;
+    justify-content: center;
+}
+
+video {
+    border: groove #AC1634 1rem;
+    width: 80%;
+    margin: 0 10%;
+}
+
+/* Slideshow container */
+.slideshow-container {
+  width: 80%;
+  /*position: relative;*/
+  margin: 0 10%;
+}
+
+/* Hide the images by default */
+.mySlides {
+  display: none;
+}
+
+.comp {
+    border: groove #7A002B 1rem;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  /*position: absolute;*/
+  /*top: 50%;*/
+  width: auto;
+  height: 100%;
+  /*margin-top: -22px;*/
+  padding: 1rem 1rem;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  /*justify-content: flex-end;*/
+  border-radius: 3px 0 0 3px;
+  align-content: center;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: #023859;
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  /*position: absolute;*/
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 1rem;
+  padding: 8px 12px;
+  /*position: absolute;*/
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #A7EBF2;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #4b757a;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}

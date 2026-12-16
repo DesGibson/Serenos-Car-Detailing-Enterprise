@@ -1,0 +1,12 @@
+CREATE TABLE scdebook (
+  fname     VARCHAR(50)  NULL,
+  lname     VARCHAR(50)  NULL,
+  phnum		NUMERIC(20, 0) NULL,
+  email     VARCHAR(50) NULL,
+  serve1	VARCHAR(20) NULL,
+  serve2	VARCHAR(20) NULL,
+  dte		DATE  NULL,
+  tme		TIME(7)  NULL,
+  addr      VARCHAR(100)  NULL,
+  addcomm   VARCHAR(MAX)   NULL
+);
