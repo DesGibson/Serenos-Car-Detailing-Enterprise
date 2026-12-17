@@ -109,7 +109,7 @@ h1 {
 .displayr {
     float: right;
     width: 15rem;
-    height: auto;
+    height: 15rem;
     margin-left: 2rem;
     margin-bottom: 0.5rem;
     border: groove #7A002B 1rem;
@@ -118,19 +118,19 @@ h1 {
 .displayl {
     float: left;
     width: 15rem;
-    height: auto;
+    height: 15rem;
     margin-right: 2rem;
     margin-bottom: 0.5rem;
     border: groove #AC1634 1rem;
 }
 
 .disleft {
-    justify-content: left;
+    justify-content: center;
     text-align: center;
 }
 
 .disright {
-    justify-content: right;
+    justify-content: center;
     text-align: center;
 }
 
