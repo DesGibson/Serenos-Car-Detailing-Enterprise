@@ -115,11 +115,33 @@ h1 {
     border: groove #7A002B 1rem;
 }
 
+.displayrsmall {
+    /*float: right;*/
+    display: block;
+    justify-content: center;
+    width: 15rem;
+    height: 15rem;
+    margin: auto;
+    margin-bottom: 0.5rem;
+    border: groove #7A002B 1rem;
+}
+
 .displayl {
     float: left;
     width: 15rem;
     height: 15rem;
     margin-right: 2rem;
+    margin-bottom: 0.5rem;
+    border: groove #AC1634 1rem;
+}
+
+.displaylsmall {
+    /*float: left;*/
+    display: block;
+    justify-content: center;
+    width: 15rem;
+    height: 15rem;
+    margin: auto;
     margin-bottom: 0.5rem;
     border: groove #AC1634 1rem;
 }
@@ -131,6 +153,12 @@ h1 {
 
 .disright {
     justify-content: center;
+    text-align: center;
+}
+
+#explan {
+    display: flex;
+    text-align: justify;
     text-align: center;
 }
 
