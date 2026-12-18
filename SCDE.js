@@ -27,3 +27,32 @@ function showSlides(n) {
   dots[slideIndex-1].className += " active";
 }
 
+function dislChange() {
+    var x = document.getElementById("displayl");
+    if (x.className === "displayl") {
+        x.className += " small";
+    }
+    else {
+        x.className = "displayl"
+    }
+}
+
+function disrChange() {
+    var x = document.getElementById("displayr");
+    if (x.className === "displayr") {
+        x.className += " small";
+    }
+    else {
+        x.className = "displayr"
+    }
+}
+
+function poemChange() {
+    var x = document.getElementById("explan");
+    if (x.idName === "explan") {
+        x.idName += " small";
+    }
+    else {
+        x.idName = "explan"
+    }
+}
