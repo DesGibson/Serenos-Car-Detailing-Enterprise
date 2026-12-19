@@ -115,6 +115,7 @@ h1 {
     border: groove #7A002B 1rem;
 }
 
+@media screen and (max-width: 600px){
 .displayrsmall {
     /*float: right;*/
     display: block;
@@ -124,6 +125,7 @@ h1 {
     margin: auto;
     margin-bottom: 0.5rem;
     border: groove #7A002B 1rem;
+}
 }
 
 .displayl {
@@ -135,6 +137,7 @@ h1 {
     border: groove #AC1634 1rem;
 }
 
+@media screen and (max-width: 600px){
 .displaylsmall {
     /*float: left;*/
     display: block;
@@ -144,6 +147,7 @@ h1 {
     margin: auto;
     margin-bottom: 0.5rem;
     border: groove #AC1634 1rem;
+}
 }
 
 .disleft {
@@ -162,10 +166,13 @@ h1 {
     text-align: center;
 }
 
-#explan {
+@media screen and (max-width: 600px){
+#explansmall {
     display: flex;
     text-align: justify;
     text-align: center;
+    width: 100%;
+}
 }
 
 .subsec {
