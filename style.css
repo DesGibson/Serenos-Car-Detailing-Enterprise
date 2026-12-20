@@ -348,6 +348,10 @@ video {
 .disright {
     text-align: center;
 }
+.subsec {
+    text-align: center;
+}
+
 #explan {
     display: flex;
     text-align: justify;
