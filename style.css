@@ -36,14 +36,6 @@ h1 {
     /**align-items: center;**/
 }
 
-@media screen and (max-width: 2000px){
-.showsmall {
-    align-content: center;
-    width: 100%;
-    /**align-items: center;**/
-}
-}
-
 .intro {
     text-align: center;
 }
@@ -123,19 +115,6 @@ h1 {
     border: groove #7A002B 1rem;
 }
 
-@media screen and (max-width: 2000px){
-.displayrsmall {
-    /*float: right;*/
-    display: block;
-    justify-content: center;
-    width: 15rem;
-    height: 15rem;
-    margin: auto;
-    margin-bottom: 0.5rem;
-    border: groove #7A002B 1rem;
-}
-}
-
 .displayl {
     float: left;
     width: 15rem;
@@ -143,19 +122,6 @@ h1 {
     margin-right: 2rem;
     margin-bottom: 0.5rem;
     border: groove #AC1634 1rem;
-}
-
-@media screen and (max-width: 2000px){
-.displaylsmall {
-    /*float: left;*/
-    display: block;
-    justify-content: center;
-    width: 15rem;
-    height: 15rem;
-    margin: auto;
-    margin-bottom: 0.5rem;
-    border: groove #AC1634 1rem;
-}
 }
 
 .disleft {
@@ -172,15 +138,6 @@ h1 {
     display: flex;
     text-align: justify;
     text-align: center;
-}
-
-@media screen and (max-width: 2000px){
-#explansmall {
-    display: flex;
-    text-align: justify;
-    text-align: center;
-    width: 100%;
-}
 }
 
 .subsec {
@@ -357,4 +314,38 @@ video {
 @keyframes fade {
   from {opacity: .4}
   to {opacity: 1}
+}
+
+@media screen and (max-width: 800px){
+.show {
+    align-content: center;
+    width: 100%;
+    /**align-items: center;**/
+}
+.displayr {
+    /*float: right;*/
+    display: block;
+    justify-content: center;
+    width: 15rem;
+    height: 15rem;
+    margin: auto;
+    margin-bottom: 0.5rem;
+    border: groove #7A002B 1rem;
+}
+.displayl {
+    /*float: left;*/
+    display: block;
+    justify-content: center;
+    width: 15rem;
+    height: 15rem;
+    margin: auto;
+    margin-bottom: 0.5rem;
+    border: groove #AC1634 1rem;
+}
+#explan {
+    display: flex;
+    text-align: justify;
+    text-align: center;
+    width: 100%;
+}
 }
