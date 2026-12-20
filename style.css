@@ -142,7 +142,7 @@ h1 {
 }
 
 .subsec {
-    display: flow-root;
+    /*display: flow-root;*/
     margin: 3rem;
     padding: 1.5rem;
 }
@@ -317,7 +317,7 @@ video {
   to {opacity: 1}
 }
 
-@media screen and (max-width: 800px){
+@media screen and (max-width: 1000px){
 *{
     margin:0;
     padding:0;
