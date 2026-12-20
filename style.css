@@ -317,7 +317,7 @@ video {
   to {opacity: 1}
 }
 
-@media screen and (max-width: 1000px){
+@media screen and (max-width: 720px){
 *{
     margin:0;
     padding:0;
