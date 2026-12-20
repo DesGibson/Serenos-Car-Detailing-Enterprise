@@ -374,7 +374,7 @@ body {
     text-align: center;
     width: 100%;
 }
-#explan p {
+#explan p, h2 {
     font-size: 10px;
 }
 }
