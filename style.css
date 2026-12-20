@@ -341,20 +341,22 @@ body {
     /**align-items: center;**/
 }
 .displayr {
-    /*float: right;
-    display: block;*/
+    /*float: right;*/
+    display: block;
     justify-content: center;
     width: 15rem;
     height: 15rem;
+    margin: auto;
     margin-bottom: 0.5rem;
     border: groove #7A002B 1rem;
 }
 .displayl {
-    /*float: left;
-    display: block;*/
+    /*float: left;*/
+    display: block;
     justify-content: center;
     width: 15rem;
     height: 15rem;
+    margin: auto;
     margin-bottom: 0.5rem;
     border: groove #AC1634 1rem;
 }
