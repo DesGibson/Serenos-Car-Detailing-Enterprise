@@ -36,9 +36,10 @@ h1 {
     /**align-items: center;**/
 }
 
-@media screen and (max-width: 1000px){
+@media screen and (max-width: 2000px){
 .showsmall {
     align-content: center;
+    width: 100%;
     /**align-items: center;**/
 }
 }
@@ -122,7 +123,7 @@ h1 {
     border: groove #7A002B 1rem;
 }
 
-@media screen and (max-width: 1000px){
+@media screen and (max-width: 2000px){
 .displayrsmall {
     /*float: right;*/
     display: block;
@@ -144,7 +145,7 @@ h1 {
     border: groove #AC1634 1rem;
 }
 
-@media screen and (max-width: 1000px){
+@media screen and (max-width: 2000px){
 .displaylsmall {
     /*float: left;*/
     display: block;
@@ -173,7 +174,7 @@ h1 {
     text-align: center;
 }
 
-@media screen and (max-width: 1000px){
+@media screen and (max-width: 2000px){
 #explansmall {
     display: flex;
     text-align: justify;
