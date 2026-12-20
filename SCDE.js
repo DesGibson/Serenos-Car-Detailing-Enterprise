@@ -56,3 +56,13 @@ function poemChange() {
         x.idName = "explan"
     }
 }
+
+function showChange() {
+    var x = document.getElementById("show");
+    if (x.idName === "show") {
+        x.idName += " small";
+    }
+    else {
+        x.idName = "show"
+    }
+}
