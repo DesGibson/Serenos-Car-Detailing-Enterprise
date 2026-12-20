@@ -8,7 +8,6 @@
 body {
     background-image: linear-gradient(#26658C, #023859, #011C40);
     background-repeat: no-repeat;
-    background-size: cover;
     color: #A7EBF2;
 }
 
@@ -141,8 +140,9 @@ h1 {
     text-align: center;
 }
 
+
 .subsec {
-    /*display: flow-root;*/
+    display: flow-root;
     margin: 3rem;
     padding: 1.5rem;
 }
@@ -317,12 +317,13 @@ video {
   to {opacity: 1}
 }
 
-@media screen and (max-width: 750px){  
+@media screen and (max-width: 720px){
+
 .show {
     align-content: center;
-    width: 100%;
     /**align-items: center;**/
 }
+
 .displayr {
     /*float: right;*/
     display: block;
@@ -333,6 +334,7 @@ video {
     margin-bottom: 0.5rem;
     border: groove #7A002B 1rem;
 }
+
 .displayl {
     /*float: left;*/
     display: block;
@@ -343,16 +345,6 @@ video {
     margin-bottom: 0.5rem;
     border: groove #AC1634 1rem;
 }
-.disleft {
-    text-align: center;
-}
-
-.disright {
-    text-align: center;
-}
-.subsec {
-    text-align: center;
-}
 
 #explan {
     display: flex;
@@ -360,10 +352,17 @@ video {
     text-align: center;
     width: 100%;
 }
+
 #explan h2 {
-    font-size: 10pt;
-}
-#explan p {
     font-size: 8pt;
 }
+
+#explan p {
+    font-size: 6pt;
+}
+
+.subsec {
+    text-align: center;
+}
+
 }
