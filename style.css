@@ -318,6 +318,22 @@ video {
 }
 
 @media screen and (max-width: 800px){
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Times New Roman', Times, serif;
+    width: 100%;
+}
+
+body {
+    background-image: linear-gradient(#26658C, #023859, #011C40);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #A7EBF2;
+    width: 100%
+}
+    
 .show {
     align-content: center;
     width: 100%;
