@@ -354,4 +354,7 @@ video {
     text-align: center;
     width: 100%;
 }
+#explan p {
+    font-size: 10px;
+}
 }
