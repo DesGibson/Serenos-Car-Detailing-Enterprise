@@ -317,7 +317,7 @@ video {
   to {opacity: 1}
 }
 
-@media screen and (max-width: 850px){
+@media screen and (max-width: 750px){
 
 .show {
     align-content: center;
