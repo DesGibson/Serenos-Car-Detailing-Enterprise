@@ -9,7 +9,7 @@
 body {
     background-image: linear-gradient(#26658C, #023859, #011C40);
     background-repeat: no-repeat;
-    background-size: auto;
+    background-size: 100%;
     color: #A7EBF2;
     width: 100%;
 }
@@ -331,7 +331,7 @@ video {
 body {
     background-image: linear-gradient(#26658C, #023859, #011C40);
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: 100%;
     color: #A7EBF2;
     width: 100%
 }    
