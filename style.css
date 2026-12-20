@@ -351,16 +351,8 @@ video {
     text-align: justify;
     text-align: center;
     width: 100%;
+    font-size: 10px;
 }
-
-#explan h2 {
-    font-size: 8pt;
-}
-
-#explan p {
-    font-size: 6pt;
-}
-
 .subsec {
     text-align: center;
 }
