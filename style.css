@@ -28,8 +28,8 @@ h1 {
 }
 
 .show {
-    width: 90%;
-    padding: 5%;
+    width: 100%;
+    /*padding: 5%;*/
     padding-top: 0;
     margin: 5%;
     align-content: center;
