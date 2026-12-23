@@ -354,60 +354,11 @@ video {
 }
 
 #explan h2 {
-    font-size: 16px;
+    font-size: 14px;
 }
 
 #explan p {
-    font-size: 12px;
-}
-.subsec {
-    text-align: center;
-}
-
-}
-
-@media screen and (max-width: 650px){
-
-.show {
-    align-content: center;
-    /**align-items: center;**/
-}
-
-.displayr {
-    /*float: right;*/
-    display: block;
-    justify-content: center;
-    width: 10rem;
-    height: 10rem;
-    margin: auto;
-    margin-bottom: 0.35rem;
-    border: groove #7A002B 0.75rem;
-}
-
-.displayl {
-    /*float: left;*/
-    display: block;
-    justify-content: center;
-    width: 10rem;
-    height: 10rem;
-    margin: auto;
-    margin-bottom: 0.35rem;
-    border: groove #AC1634 0.75rem;
-}
-
-#explan {
-    display: flex;
-    text-align: justify;
-    text-align: center;
-    width: 100%;
-}
-
-#explan h2 {
-    font-size: 12px;
-}
-
-#explan p {
-    font-size: 8px;
+    font-size: 10px;
 }
 .subsec {
     text-align: center;
