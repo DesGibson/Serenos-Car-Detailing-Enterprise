@@ -348,6 +348,10 @@ video {
 @media screen and (max-width: 750px){
 
 .show {
+    width: 98%;
+    padding: 1%;
+    padding-top: 0;
+    margin: 1%;
     align-content: center;
     /**align-items: center;**/
 }
@@ -358,7 +362,7 @@ video {
 }
 
 .show p {
-    font-size: 6px;
+    font-size: 7px;
     /**align-items: center;**/
 }
 
