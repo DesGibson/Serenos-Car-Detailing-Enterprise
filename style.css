@@ -36,6 +36,16 @@ h1 {
     /**align-items: center;**/
 }
 
+.show h1 {
+    font-size: 20px;
+    /**align-items: center;**/
+}
+
+.show p {
+    font-size: 16px;
+    /**align-items: center;**/
+}
+
 .intro {
     text-align: center;
 }
@@ -348,7 +358,7 @@ video {
 }
 
 .show p {
-    font-size: 9px;
+    font-size: 8px;
     /**align-items: center;**/
 }
 
