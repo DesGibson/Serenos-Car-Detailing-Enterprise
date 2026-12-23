@@ -350,17 +350,16 @@ video {
     display: flex;
     text-align: justify;
     text-align: center;
-    /*width: 100%;*/
-    font-size: 8px;
+    width: 100%;
 }
 
-/*#explan h2 {
+#explan h2 {
     font-size: 10px;
 }
 
 #explan p {
     font-size: 8px;
-}*/
+}
 .subsec {
     text-align: center;
 }
