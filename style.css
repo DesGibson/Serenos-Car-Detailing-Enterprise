@@ -353,12 +353,12 @@ video {
 }
 
 .show h1 {
-    font-size: 14px;
+    font-size: 12px;
     /**align-items: center;**/
 }
 
 .show p {
-    font-size: 8px;
+    font-size: 6px;
     /**align-items: center;**/
 }
 
