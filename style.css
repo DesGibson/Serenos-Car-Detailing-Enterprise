@@ -118,8 +118,8 @@ h1 {
 
 .displayr {
     float: right;
-    width: 15rem;
-    height: 15rem;
+    width: 25rem;
+    height: 25rem;
     margin-left: 2rem;
     margin-bottom: 0.5rem;
     border: groove #7A002B 1rem;
@@ -127,8 +127,8 @@ h1 {
 
 .displayl {
     float: left;
-    width: 15rem;
-    height: 15rem;
+    width: 25rem;
+    height: 25rem;
     margin-right: 2rem;
     margin-bottom: 0.5rem;
     border: groove #AC1634 1rem;
