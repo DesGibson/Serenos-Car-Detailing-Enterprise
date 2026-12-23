@@ -211,6 +211,24 @@ input, select {
     font-size: 2rem;
 }
 
+.befaft {
+    width: 65%;
+    margin: auto;
+    background-color: #A7EBF270;
+    color: #011C40;
+    border-radius: 0 25px 25px 25px;
+    border: 5px solid #FFFFFF;
+}
+
+.befaft h1 {
+    text-align: center;
+}
+
+.befaft p {
+    column-count: 2;
+    text-align: center;
+}
+
 .proj {
     width: 80%;
     margin: 0 10%;
