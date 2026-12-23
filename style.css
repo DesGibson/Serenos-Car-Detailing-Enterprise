@@ -366,7 +366,7 @@ video {
 
 }
 
-@media screen and (max-width: 550px){
+@media screen and (max-width: 650px){
 
 .show {
     align-content: center;
@@ -403,11 +403,11 @@ video {
 }
 
 #explan h2 {
-    font-size: 14px;
+    font-size: 12px;
 }
 
 #explan p {
-    font-size: 10px;
+    font-size: 8px;
 }
 .subsec {
     text-align: center;
