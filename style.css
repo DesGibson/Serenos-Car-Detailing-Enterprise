@@ -37,12 +37,12 @@ h1 {
 }
 
 .show h1 {
-    font-size: 20px;
+    font-size: 36px;
     /**align-items: center;**/
 }
 
 .show p {
-    font-size: 16px;
+    font-size: 24px;
     /**align-items: center;**/
 }
 
