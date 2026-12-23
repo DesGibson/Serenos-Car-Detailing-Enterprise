@@ -348,7 +348,7 @@ video {
 }
 
 .show p {
-    font-size: 10px;
+    font-size: 9px;
     /**align-items: center;**/
 }
 
@@ -381,13 +381,13 @@ video {
     width: 100%;
 }
 
-#explan h2 {
+/*#explan h2 {
     font-size: 8px;
 }
 
 #explan p {
     font-size: 6px;
-}
+}*/
 
 .subsec {
     text-align: center;
