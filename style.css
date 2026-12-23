@@ -37,12 +37,12 @@ h1 {
 }
 
 .show h1 {
-    font-size: 36px;
+    font-size: 28px;
     /**align-items: center;**/
 }
 
 .show p {
-    font-size: 24px;
+    font-size: 18px;
     /**align-items: center;**/
 }
 
@@ -118,8 +118,8 @@ h1 {
 
 .displayr {
     float: right;
-    width: 25rem;
-    height: 25rem;
+    width: 20rem;
+    height: 20rem;
     margin-left: 2rem;
     margin-bottom: 0.5rem;
     border: groove #7A002B 1rem;
@@ -127,8 +127,8 @@ h1 {
 
 .displayl {
     float: left;
-    width: 25rem;
-    height: 25rem;
+    width: 20rem;
+    height: 20rem;
     margin-right: 2rem;
     margin-bottom: 0.5rem;
     border: groove #AC1634 1rem;
