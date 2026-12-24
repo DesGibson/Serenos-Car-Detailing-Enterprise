@@ -362,7 +362,7 @@ video {
 }
 
 .show p {
-    font-size: 7px;
+    font-size: 7.5px;
     /**align-items: center;**/
 }
 
@@ -370,8 +370,8 @@ video {
     /*float: right;*/
     display: block;
     justify-content: center;
-    width: 10rem;
-    height: 10rem;
+    width: 13rem;
+    height: 13rem;
     margin: auto;
     margin-bottom: 0.5rem;
     border: groove #7A002B 1rem;
@@ -381,8 +381,8 @@ video {
     /*float: left;*/
     display: block;
     justify-content: center;
-    width: 10rem;
-    height: 10rem;
+    width: 13rem;
+    height: 13rem;
     margin: auto;
     margin-bottom: 0.5rem;
     border: groove #AC1634 1rem;
