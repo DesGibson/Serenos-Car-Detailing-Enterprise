@@ -370,8 +370,8 @@ video {
     /*float: right;*/
     display: block;
     justify-content: center;
-    width: 15rem;
-    height: 15rem;
+    width: 10rem;
+    height: 10rem;
     margin: auto;
     margin-bottom: 0.5rem;
     border: groove #7A002B 1rem;
@@ -381,15 +381,15 @@ video {
     /*float: left;*/
     display: block;
     justify-content: center;
-    width: 15rem;
-    height: 15rem;
+    width: 10rem;
+    height: 10rem;
     margin: auto;
     margin-bottom: 0.5rem;
     border: groove #AC1634 1rem;
 }
 
 #explan {
-    display: flex;
+    display: block;
     text-align: justify;
     text-align: center;
     width: 100%;
